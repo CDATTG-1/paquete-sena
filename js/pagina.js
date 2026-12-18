@@ -90,6 +90,16 @@ function prepararDescargas() {
     enlaces.forEach(function (enlace) {
         enlace.addEventListener("click", function (evento) {
             evento.preventDefault();
+
+            if (enlace.hasAttribute("data-pendiente")) {
+                avisarDescarga(
+                    "Archivo no publicado",
+                    "La versión Linux del Bot SENA SOFIA todavía no está cargada. Las otras tres descargas sí están disponibles.",
+                    "info"
+                );
+                return;
+            }
+
             confirmarDescarga(enlace);
         });
     });

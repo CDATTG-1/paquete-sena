@@ -179,11 +179,11 @@ require __DIR__ . '/parciales/cabecera.php';
                             </span>
                             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
                         </a>
-                        <a class="boton-zip boton-linux" href="descargas/bot-sofia-linux.tar.gz" download data-paquete>
+                        <a class="boton-zip boton-linux" href="#bot-sofia-linux" data-paquete data-pendiente>
                             <img class="icono-linux" src="img/linux.png" alt="">
                             <span>
                                 <strong>Versión Linux</strong>
-                                <small>Ubuntu · tar.gz</small>
+                                <small>Aún no publicado</small>
                             </span>
                             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
                         </a>
