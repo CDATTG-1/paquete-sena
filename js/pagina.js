@@ -139,6 +139,22 @@ function confirmarDescarga(enlace) {
  * @param {string} nombreVersion
  */
 function iniciarDescarga(enlace, nombreVersion) {
+    if (/^https?:/i.test(enlace.href)) {
+        const temporal = document.createElement("a");
+        temporal.href = enlace.href;
+        temporal.target = "_blank";
+        temporal.rel = "noopener";
+        document.body.appendChild(temporal);
+        temporal.click();
+        temporal.remove();
+        avisarDescarga(
+            "Descarga exitosa",
+            nombreVersion + " se está guardando en tu equipo.",
+            "success"
+        );
+        return;
+    }
+
     fetch(enlace.href, { method: "HEAD" })
         .then(function (respuesta) {
             if (!respuesta.ok && respuesta.status !== 405) {

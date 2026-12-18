@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paquete de Herramientas SENA</title>
+    <meta name="description" content="Paquete de herramientas SENA: Bot SENA SOFIA y Consulta de SharePoint para Windows y Linux.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+        <div class="contenedor barra">
+            <div class="marca-bloque">
+                <a class="marca" href="index.html" aria-label="SENA">
+                    <svg class="marca-icono" viewBox="0 0 537 528" fill="currentColor" aria-hidden="true">
+<path fill-rule="evenodd" d="M267.0 277.0 L134.0 505.0 L169.0 523.0 L256.0 374.0 L260.0 370.0 L264.0 368.0 L273.0 368.0 L276.0 370.0 L281.0 376.0 L286.0 386.0 L297.0 403.0 L299.0 408.0 L307.0 420.0 L309.0 425.0 L320.0 442.0 L322.0 447.0 L330.0 459.0 L332.0 464.0 L343.0 481.0 L345.0 486.0 L353.0 498.0 L367.0 523.0 L372.0 521.0 L374.0 519.0 L402.0 505.0 L403.0 503.0 Z M288.0 234.0 L299.0 254.0 L307.0 266.0 L309.0 271.0 L314.0 278.0 L316.0 283.0 L321.0 290.0 L323.0 295.0 L328.0 302.0 L330.0 307.0 L335.0 314.0 L337.0 319.0 L352.0 343.0 L354.0 348.0 L359.0 355.0 L361.0 360.0 L366.0 367.0 L368.0 372.0 L390.0 408.0 L392.0 413.0 L397.0 420.0 L399.0 425.0 L404.0 432.0 L406.0 437.0 L428.0 473.0 L432.0 481.0 L434.0 482.0 L462.0 455.0 L447.0 430.0 L445.0 425.0 L440.0 418.0 L422.0 385.0 L417.0 378.0 L395.0 338.0 L390.0 331.0 L372.0 298.0 L370.0 296.0 L368.0 290.0 L369.0 283.0 L375.0 276.0 L383.0 273.0 L532.0 273.0 L532.0 234.0 Z M245.0 234.0 L4.0 235.0 L4.0 274.0 L152.0 274.0 L158.0 275.0 L162.0 277.0 L167.0 283.0 L167.0 292.0 L164.0 298.0 L162.0 300.0 L160.0 305.0 L158.0 307.0 L156.0 312.0 L154.0 314.0 L152.0 319.0 L150.0 321.0 L148.0 326.0 L146.0 328.0 L144.0 333.0 L142.0 335.0 L140.0 340.0 L138.0 342.0 L136.0 347.0 L134.0 349.0 L132.0 354.0 L130.0 356.0 L128.0 361.0 L126.0 363.0 L124.0 368.0 L122.0 370.0 L120.0 375.0 L98.0 412.0 L95.0 419.0 L77.0 449.0 L74.0 456.0 L104.0 484.0 L106.0 479.0 L120.0 456.0 L123.0 449.0 L141.0 419.0 L144.0 412.0 L162.0 382.0 L165.0 375.0 L187.0 338.0 L190.0 331.0 L208.0 301.0 L211.0 294.0 L229.0 264.0 L232.0 257.0 L242.0 241.0 Z M378.0 215.0 L412.0 214.0 L416.0 206.0 L420.0 201.0 L473.0 202.0 L479.0 214.0 L516.0 215.0 L516.0 213.0 L467.0 139.0 L430.0 139.0 Z M447.0 158.0 L451.0 163.0 L453.0 168.0 L462.0 182.0 L461.0 185.0 L431.0 182.0 L444.0 160.0 Z M255.0 139.0 L255.0 215.0 L287.0 214.0 L289.0 166.0 L332.0 215.0 L375.0 215.0 L375.0 139.0 L343.0 139.0 L340.0 187.0 L299.0 140.0 Z M149.0 139.0 L149.0 215.0 L240.0 215.0 L240.0 198.0 L182.0 197.0 L183.0 183.0 L234.0 183.0 L234.0 167.0 L182.0 166.0 L183.0 155.0 L238.0 155.0 L238.0 139.0 Z M32.0 153.0 L31.0 156.0 L31.0 165.0 L33.0 170.0 L38.0 175.0 L44.0 178.0 L57.0 182.0 L92.0 188.0 L100.0 193.0 L100.0 195.0 L94.0 200.0 L89.0 201.0 L74.0 201.0 L65.0 198.0 L62.0 195.0 L62.0 190.0 L29.0 190.0 L30.0 198.0 L33.0 204.0 L36.0 207.0 L45.0 212.0 L52.0 214.0 L67.0 216.0 L91.0 216.0 L108.0 214.0 L118.0 211.0 L126.0 207.0 L132.0 201.0 L134.0 197.0 L134.0 187.0 L131.0 181.0 L125.0 176.0 L119.0 173.0 L109.0 170.0 L74.0 164.0 L69.0 162.0 L66.0 159.0 L66.0 156.0 L68.0 154.0 L76.0 152.0 L86.0 152.0 L95.0 154.0 L99.0 158.0 L100.0 161.0 L131.0 160.0 L131.0 157.0 L128.0 150.0 L123.0 145.0 L117.0 142.0 L100.0 138.0 L64.0 138.0 L46.0 142.0 L37.0 147.0 Z M261.0 4.0 L249.0 7.0 L239.0 12.0 L226.0 23.0 L219.0 33.0 L214.0 45.0 L212.0 54.0 L212.0 68.0 L215.0 81.0 L221.0 93.0 L235.0 108.0 L243.0 113.0 L253.0 117.0 L264.0 119.0 L273.0 119.0 L287.0 116.0 L292.0 113.0 L294.0 113.0 L302.0 108.0 L313.0 97.0 L322.0 81.0 L325.0 68.0 L325.0 55.0 L323.0 45.0 L318.0 33.0 L311.0 23.0 L301.0 14.0 L288.0 7.0 L276.0 4.0 Z"/>
+</svg>
+                </a>
+                <span class="marca-sep" aria-hidden="true"></span>
+                <p class="marca-sitio">Herramientas SENA</p>
+            </div>
+            <button class="menu-boton" type="button" aria-expanded="false" aria-controls="navegacion">
+                Menú
+            </button>
+            <nav class="nav-principal" id="navegacion" aria-label="Principal">
+                                    <a
+                        class="nav-enlace activo"
+                        href="index.html"
+                        aria-current="page"                    >
+                                                    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5Z"/></svg>
+                                                Inicio                    </a>
+                                    <a
+                        class="nav-enlace"
+                        href="informacion.html"
+                                            >
+                                                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                                                Información                    </a>
+                                    <a
+                        class="nav-enlace"
+                        href="ayuda.html"
+                                            >
+                                                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 9.2a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1.4.9-1.4 1.8V14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 17h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                                                Ayuda                    </a>
+                            </nav>
+        </div>
+    </header>
+    <main id="contenido">
+        <section class="hero contenedor">
+            <div class="hero-texto">
+                <h1>
+                    <span class="h1-linea">Paquete de Herramientas</span>
+                    <span class="h1-sena">SENA</span>
+                </h1>
+                <p>Automatiza tus procesos y accede a la información de forma más rápida y sencilla.</p>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-lema">
+                    <svg class="lema-icono" viewBox="0 0 537 528" fill="currentColor" aria-hidden="true">
+<path fill-rule="evenodd" d="M267.0 277.0 L134.0 505.0 L169.0 523.0 L256.0 374.0 L260.0 370.0 L264.0 368.0 L273.0 368.0 L276.0 370.0 L281.0 376.0 L286.0 386.0 L297.0 403.0 L299.0 408.0 L307.0 420.0 L309.0 425.0 L320.0 442.0 L322.0 447.0 L330.0 459.0 L332.0 464.0 L343.0 481.0 L345.0 486.0 L353.0 498.0 L367.0 523.0 L372.0 521.0 L374.0 519.0 L402.0 505.0 L403.0 503.0 Z M288.0 234.0 L299.0 254.0 L307.0 266.0 L309.0 271.0 L314.0 278.0 L316.0 283.0 L321.0 290.0 L323.0 295.0 L328.0 302.0 L330.0 307.0 L335.0 314.0 L337.0 319.0 L352.0 343.0 L354.0 348.0 L359.0 355.0 L361.0 360.0 L366.0 367.0 L368.0 372.0 L390.0 408.0 L392.0 413.0 L397.0 420.0 L399.0 425.0 L404.0 432.0 L406.0 437.0 L428.0 473.0 L432.0 481.0 L434.0 482.0 L462.0 455.0 L447.0 430.0 L445.0 425.0 L440.0 418.0 L422.0 385.0 L417.0 378.0 L395.0 338.0 L390.0 331.0 L372.0 298.0 L370.0 296.0 L368.0 290.0 L369.0 283.0 L375.0 276.0 L383.0 273.0 L532.0 273.0 L532.0 234.0 Z M245.0 234.0 L4.0 235.0 L4.0 274.0 L152.0 274.0 L158.0 275.0 L162.0 277.0 L167.0 283.0 L167.0 292.0 L164.0 298.0 L162.0 300.0 L160.0 305.0 L158.0 307.0 L156.0 312.0 L154.0 314.0 L152.0 319.0 L150.0 321.0 L148.0 326.0 L146.0 328.0 L144.0 333.0 L142.0 335.0 L140.0 340.0 L138.0 342.0 L136.0 347.0 L134.0 349.0 L132.0 354.0 L130.0 356.0 L128.0 361.0 L126.0 363.0 L124.0 368.0 L122.0 370.0 L120.0 375.0 L98.0 412.0 L95.0 419.0 L77.0 449.0 L74.0 456.0 L104.0 484.0 L106.0 479.0 L120.0 456.0 L123.0 449.0 L141.0 419.0 L144.0 412.0 L162.0 382.0 L165.0 375.0 L187.0 338.0 L190.0 331.0 L208.0 301.0 L211.0 294.0 L229.0 264.0 L232.0 257.0 L242.0 241.0 Z M378.0 215.0 L412.0 214.0 L416.0 206.0 L420.0 201.0 L473.0 202.0 L479.0 214.0 L516.0 215.0 L516.0 213.0 L467.0 139.0 L430.0 139.0 Z M447.0 158.0 L451.0 163.0 L453.0 168.0 L462.0 182.0 L461.0 185.0 L431.0 182.0 L444.0 160.0 Z M255.0 139.0 L255.0 215.0 L287.0 214.0 L289.0 166.0 L332.0 215.0 L375.0 215.0 L375.0 139.0 L343.0 139.0 L340.0 187.0 L299.0 140.0 Z M149.0 139.0 L149.0 215.0 L240.0 215.0 L240.0 198.0 L182.0 197.0 L183.0 183.0 L234.0 183.0 L234.0 167.0 L182.0 166.0 L183.0 155.0 L238.0 155.0 L238.0 139.0 Z M32.0 153.0 L31.0 156.0 L31.0 165.0 L33.0 170.0 L38.0 175.0 L44.0 178.0 L57.0 182.0 L92.0 188.0 L100.0 193.0 L100.0 195.0 L94.0 200.0 L89.0 201.0 L74.0 201.0 L65.0 198.0 L62.0 195.0 L62.0 190.0 L29.0 190.0 L30.0 198.0 L33.0 204.0 L36.0 207.0 L45.0 212.0 L52.0 214.0 L67.0 216.0 L91.0 216.0 L108.0 214.0 L118.0 211.0 L126.0 207.0 L132.0 201.0 L134.0 197.0 L134.0 187.0 L131.0 181.0 L125.0 176.0 L119.0 173.0 L109.0 170.0 L74.0 164.0 L69.0 162.0 L66.0 159.0 L66.0 156.0 L68.0 154.0 L76.0 152.0 L86.0 152.0 L95.0 154.0 L99.0 158.0 L100.0 161.0 L131.0 160.0 L131.0 157.0 L128.0 150.0 L123.0 145.0 L117.0 142.0 L100.0 138.0 L64.0 138.0 L46.0 142.0 L37.0 147.0 Z M261.0 4.0 L249.0 7.0 L239.0 12.0 L226.0 23.0 L219.0 33.0 L214.0 45.0 L212.0 54.0 L212.0 68.0 L215.0 81.0 L221.0 93.0 L235.0 108.0 L243.0 113.0 L253.0 117.0 L264.0 119.0 L273.0 119.0 L287.0 116.0 L292.0 113.0 L294.0 113.0 L302.0 108.0 L313.0 97.0 L322.0 81.0 L325.0 68.0 L325.0 55.0 L323.0 45.0 L318.0 33.0 L311.0 23.0 L301.0 14.0 L288.0 7.0 L276.0 4.0 Z"/>
+</svg>
+                    <p class="script">Transformando vidas</p>
+                </div>
+                <div class="hero-foto" aria-hidden="true">
+                    <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice">
+                        <defs>
+                            <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#f4f8f6"/>
+                                <stop offset="1" stop-color="#c9ddd2"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="640" height="400" fill="url(#cielo)"/>
+                        <ellipse cx="90" cy="250" rx="90" ry="70" fill="#d5ebda"/>
+                        <rect x="168" y="70" width="340" height="230" fill="#f3f6f4"/>
+                        <rect x="188" y="92" width="300" height="150" fill="#d5e0da"/>
+                                                                                    <rect
+                                    x="198"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="234"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="270"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="306"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="342"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="378"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="414"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="450"
+                                    y="102"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                                                                                <rect
+                                    x="198"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="234"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="270"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="306"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="342"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="378"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="414"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="450"
+                                    y="129"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                                                                                <rect
+                                    x="198"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="234"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="270"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="306"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="342"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="378"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="414"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="450"
+                                    y="156"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                                                                                <rect
+                                    x="198"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="234"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="270"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="306"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="342"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="378"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="414"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="450"
+                                    y="183"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                                                                                <rect
+                                    x="198"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="234"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="270"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="306"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="342"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="378"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="414"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                            <rect
+                                    x="450"
+                                    y="210"
+                                    width="24"
+                                    height="16"
+                                    fill="#8eaaa0"
+                                />
+                                                                            <rect x="300" y="242" width="70" height="58" fill="#e7eee9"/>
+                        <path d="M250 62 H430 L470 92 H210 Z" fill="#e7eee9"/>
+                        <circle cx="70" cy="230" r="62" fill="#6eaf72"/>
+                        <rect x="62" y="230" width="16" height="78" fill="#6a5142"/>
+                        <circle cx="575" cy="214" r="70" fill="#2f7d49"/>
+                        <rect x="566" y="220" width="18" height="92" fill="#5b4538"/>
+                        <ellipse cx="250" cy="250" rx="46" ry="34" fill="#8fc48a"/>
+                        <ellipse cx="330" cy="360" rx="250" ry="26" fill="#d3e6cc"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="herramientas contenedor" aria-label="Herramientas del paquete">
+            <article class="tarjeta" data-herramienta="sofia">
+                <div class="ilustracion">
+                    <svg class="robot" viewBox="0 0 180 210" role="img" aria-label="Robot del Bot SENA SOFIA">
+                        <line x1="90" y1="24" x2="90" y2="8" stroke="#147a38" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="90" cy="8" r="6" fill="#2dae4e"/>
+                        <rect x="28" y="46" width="16" height="28" rx="6" fill="#147a38"/>
+                        <rect x="136" y="46" width="16" height="28" rx="6" fill="#147a38"/>
+                        <rect x="40" y="24" width="100" height="82" rx="28" fill="#f7f7f7" stroke="#173028" stroke-width="5"/>
+                        <circle cx="68" cy="58" r="13" fill="#173028"/>
+                        <circle cx="112" cy="58" r="13" fill="#173028"/>
+                        <circle cx="72" cy="54" r="4" fill="#ffffff"/>
+                        <circle cx="116" cy="54" r="4" fill="#ffffff"/>
+                        <path d="M72 82 Q90 94 108 82" fill="none" stroke="#173028" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M58 112 Q46 150 38 168" fill="none" stroke="#173028" stroke-width="12" stroke-linecap="round"/>
+                        <circle cx="36" cy="172" r="8" fill="#f7f7f7" stroke="#173028" stroke-width="4"/>
+                        <path d="M122 108 L150 78" fill="none" stroke="#173028" stroke-width="12" stroke-linecap="round"/>
+                        <circle cx="156" cy="70" r="9" fill="#f7f7f7" stroke="#173028" stroke-width="4"/>
+                        <path d="M156 58 V48" stroke="#2dae4e" stroke-width="3" stroke-linecap="round"/>
+                        <rect x="58" y="112" width="64" height="62" rx="22" fill="#f7f7f7" stroke="#173028" stroke-width="5"/>
+                        <circle cx="90" cy="140" r="14" fill="#147a38"/>
+                        <path fill="#ffffff" d="M90 131.5 L87.2 134.2 L78.2 129.6 L80.4 127.2 L87.6 133.2 L90 131.8 L92.4 133.2 L99.6 127.2 L101.8 129.6 L92.8 134.2 Z"/>
+                        <rect x="70" y="176" width="14" height="18" rx="4" fill="#173028"/>
+                        <rect x="96" y="176" width="14" height="18" rx="4" fill="#173028"/>
+                    </svg>
+                </div>
+                <div>
+                    <p class="etiqueta">Herramienta 1</p>
+                    <h2>Bot SENA SOFIA</h2>
+                    <p>Consulta fácilmente la plataforma Sofia Plus, accede a tu información y realiza búsquedas de forma rápida.</p>
+                    <p>Pulsa esta tarjeta para ver la descarga, los recursos del computador y cómo abrirla.</p>
+                    <ul class="sellos">
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Acceso rápido</li>
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Fácil de usar</li>
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> 100% seguro</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="tarjeta" data-herramienta="sharepoint">
+                <div class="ilustracion ilustracion-sharepoint" aria-hidden="true">
+                    <span class="burbuja burbuja-a"></span>
+                    <span class="burbuja burbuja-b"></span>
+                    <span class="burbuja burbuja-c"></span>
+                    <span class="cuadro-s">S</span>
+                    <svg class="lupa" viewBox="0 0 80 80">
+                        <circle cx="34" cy="34" r="18" fill="none" stroke="#24312c" stroke-width="6"/>
+                        <circle cx="34" cy="34" r="10" fill="none" stroke="#8fd0cb" stroke-width="4"/>
+                        <path d="M48 48 L66 66" stroke="#24312c" stroke-width="8" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <p class="etiqueta">Herramienta 2</p>
+                    <h2>Consulta de SharePoint</h2>
+                    <p>Busca y consulta información en SharePoint de manera práctica y sin complicaciones.</p>
+                    <p>Pulsa esta tarjeta para ver la descarga, los recursos del computador y cómo abrirla.</p>
+                    <ul class="sellos">
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Búsqueda eficiente</li>
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Interfaz simple</li>
+                        <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Optimizado</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <section class="descarga contenedor" id="descarga-paquete" data-panel-descarga hidden aria-labelledby="titulo-descarga">
+            <svg class="caja-zip" viewBox="0 0 160 140" role="img" aria-label="Caja con archivo ZIP">
+                <path d="M18 48 H78 L92 62 H142 L150 78 V124 H10 V78 Z" fill="#c9864a"/>
+                <path d="M18 48 L40 28 H108 L92 48 Z" fill="#e2b07a"/>
+                <path d="M92 48 L118 28 H132 L108 48 Z" fill="#d7a06a"/>
+                <path d="M10 78 H150 L142 124 H18 Z" fill="#b8743b"/>
+                <path d="M70 28 H90 V70 H70 Z" fill="#f7f7f7" stroke="#d9d9d9"/>
+                <rect x="74" y="40" width="12" height="8" fill="#1a9a45"/>
+                <rect x="74" y="52" width="12" height="8" fill="#1a9a45" opacity="0.7"/>
+                <text x="80" y="66" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="9" font-weight="800" fill="#147a38">ZIP</text>
+            </svg>
+            <div>
+                <h2 id="titulo-descarga">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v7m0 0 3-3m-3 3-3-3M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Descarga el Paquete Completo
+                </h2>
+                <p>Obtén las dos herramientas (Bot SENA SOFIA y Consulta de SharePoint) en un solo archivo ZIP, compatible con Windows y Linux.</p>
+                <div class="botones-zip">
+                    <a class="boton-zip boton-windows" href="descargas/paquete-windows.zip" download data-paquete>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.2 11 4.1V11H3V5.2Zm0 13.2L11 19.5V12.6H3v5.8ZM12.2 4 21 2.8v8.2h-8.8V4ZM12.2 12.6H21v8.2l-8.8-1.2v-7Z"/></svg>
+                        <span>
+                            <strong>Versión Windows</strong>
+                            <small>Descargar ZIP</small>
+                        </span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                    </a>
+                    <a class="boton-zip boton-linux" href="descargas/paquete-linux.zip" download data-paquete>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2.2c1.3 1.5 1.5 2.8.8 4.2 1 .4 1.7 1.2 1.7 2.2 0-.2.4-.5.8-.5.6 1.5-.2 2.6-1.2 3.2 1 .7 1.7 1.8 1.7 3.2 0 2.6-2.2 4.5-5.2 4.5-2.4 0-4.3-1.2-5-3-.2.8-1 1.4-2 1.4v-1.6c.5 0 .8-.3.8-.8 0-1.2.7-2 1.6-2.4-.8-.5-1.4-1.4-1.2-2.6.5 0 .9.3 1.1.8.5-.9 1.4-1.5 2.4-1.7-.4-1.2-.2-2.6 1.3-4.5.3 1.1 1 1.8 2.4 1.6Z"/><circle cx="10.2" cy="8.2" r=".7" fill="#0c4e34"/><circle cx="13.1" cy="8.2" r=".7" fill="#0c4e34"/></svg>
+                        <span>
+                            <strong>Versión Linux</strong>
+                            <small>Descargar ZIP</small>
+                        </span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                    </a>
+                </div>
+                <p class="aviso-descarga" role="status" hidden>El archivo ZIP todavía no está publicado. Cuando lo dejes en la carpeta de descargas, el botón lo entregará.</p>
+            </div>
+            <ul class="lista-ok">
+                <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Compatible con Windows y Linux</li>
+                <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Instalación sencilla</li>
+                <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Herramientas 100% seguras</li>
+                <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Desarrollado por el SENA</li>
+            </ul>
+        </section>
+
+        <div id="descarga-sofia" data-panel-descarga hidden>
+            <section class="descarga contenedor" aria-labelledby="titulo-sofia">
+                <svg class="caja-zip" viewBox="0 0 160 140" role="img" aria-label="Caja con archivo ZIP">
+                    <path d="M18 48 H78 L92 62 H142 L150 78 V124 H10 V78 Z" fill="#c9864a"/>
+                    <path d="M18 48 L40 28 H108 L92 48 Z" fill="#e2b07a"/>
+                    <path d="M92 48 L118 28 H132 L108 48 Z" fill="#d7a06a"/>
+                    <path d="M10 78 H150 L142 124 H18 Z" fill="#b8743b"/>
+                    <path d="M70 28 H90 V70 H70 Z" fill="#f7f7f7" stroke="#d9d9d9"/>
+                    <rect x="74" y="40" width="12" height="8" fill="#1a9a45"/>
+                    <rect x="74" y="52" width="12" height="8" fill="#1a9a45" opacity="0.7"/>
+                    <text x="80" y="66" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="9" font-weight="800" fill="#147a38">ZIP</text>
+                </svg>
+                <div>
+                    <h2 id="titulo-sofia">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v7m0 0 3-3m-3 3-3-3M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Bot SENA SOFIA
+                    </h2>
+                    <p>Elige la versión del computador donde se va a guardar y abrir la herramienta. No se instala: se descomprime y se abre el archivo.</p>
+                    <div class="botones-zip">
+                        <a class="boton-zip boton-windows" href="https://github.com/CDATTG-1/Paquete-de-herramientas-SENA/raw/main/descargas/bot-sofia-windows.zip" download data-paquete>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.2 11 4.1V11H3V5.2Zm0 13.2L11 19.5V12.6H3v5.8ZM12.2 4 21 2.8v8.2h-8.8V4ZM12.2 12.6H21v8.2l-8.8-1.2v-7Z"/></svg>
+                            <span>
+                                <strong>Versión Windows</strong>
+                                <small>ZIP · 434 MB</small>
+                            </span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                        </a>
+                        <a class="boton-zip boton-linux" href="descargas/bot-sofia-linux.tar.gz" download data-paquete>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2.2c1.3 1.5 1.5 2.8.8 4.2 1 .4 1.7 1.2 1.7 2.2 0-.2.4-.5.8-.5.6 1.5-.2 2.6-1.2 3.2 1 .7 1.7 1.8 1.7 3.2 0 2.6-2.2 4.5-5.2 4.5-2.4 0-4.3-1.2-5-3-.2.8-1 1.4-2 1.4v-1.6c.5 0 .8-.3.8-.8 0-1.2.7-2 1.6-2.4-.8-.5-1.4-1.4-1.2-2.6.5 0 .9.3 1.1.8.5-.9 1.4-1.5 2.4-1.7-.4-1.2-.2-2.6 1.3-4.5.3 1.1 1 1.8 2.4 1.6Z"/><circle cx="10.2" cy="8.2" r=".7" fill="#0c4e34"/><circle cx="13.1" cy="8.2" r=".7" fill="#0c4e34"/></svg>
+                            <span>
+                                <strong>Versión Linux</strong>
+                                <small>Ubuntu · tar.gz</small>
+                            </span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                        </a>
+                    </div>
+                    <p class="aviso-descarga" role="status" hidden>El archivo todavía no está publicado. Cuando lo dejes en la carpeta de descargas, el botón lo entregará.</p>
+                </div>
+                <ul class="lista-ok">
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Windows 10 u 11, 64 bits</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Ubuntu 24.04, 64 bits</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> 8 GB de RAM para una persona</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Internet para consultar SofíaPlus</li>
+                </ul>
+            </section>
+            <section class="pagina-interna contenedor" aria-label="Recursos e instalación de Bot SENA SOFIA">
+                <div class="rejilla-ayuda">
+                    <article class="bloque-ayuda">
+                        <h2>Versión Windows</h2>
+                        <p>Para un computador de escritorio o portátil con Windows 10 o Windows 11, de 64 bits. Un celular o una tablet no la soportan.</p>
+                        <p>RAM: 8 GB para una persona. 16 GB si varias personas entran al mismo tiempo por el enlace, porque cada consulta abre un navegador en ese computador.</p>
+                        <p>Disco: 3 GB libres. El ZIP pesa 434 MB y, ya descomprimido, la carpeta ocupa cerca de 1 GB. La primera vez el navegador se copia al disco del equipo.</p>
+                        <p>Programas: Windows 11 ya trae el visor de la ventana. Hace falta internet para consultar SofíaPlus.</p>
+                        <ol>
+                            <li>Pulsa Versión Windows y guarda el ZIP.</li>
+                            <li>Clic derecho en el archivo y elige Extraer todo.</li>
+                            <li>Entra a la carpeta que se creó.</li>
+                            <li>Doble clic en SofiaConsulta.exe.</li>
+                            <li>Si Windows muestra un aviso, elige Más información y luego Ejecutar de todas formas.</li>
+                            <li>La primera vez espera el aviso de que prepara el navegador. No cierres la ventana.</li>
+                            <li>Cuando se abre el panel, la herramienta ya está lista.</li>
+                        </ol>
+                    </article>
+                    <article class="bloque-ayuda">
+                        <h2>Versión Linux</h2>
+                        <p>Para un computador de escritorio o portátil con Ubuntu 24.04, de 64 bits. Un celular o una tablet no la soportan. El archivo es tar.gz, no ZIP: Ubuntu necesita los permisos de ejecución.</p>
+                        <p>RAM: 8 GB para una persona. 16 GB si varias personas entran al mismo tiempo por el enlace, porque cada consulta abre un navegador en ese computador.</p>
+                        <p>Disco: 3 GB libres. Descomprime el archivo en el disco del equipo, no en una memoria con formato Windows.</p>
+                        <p>Programas: el navegador del sistema, por ejemplo Firefox, e internet. El navegador de las consultas ya viene dentro.</p>
+                        <ol>
+                            <li>Pulsa Versión Linux y guarda el archivo en la carpeta personal.</li>
+                            <li>Abre una terminal en esa carpeta y ejecuta: tar -xzf bot-sofia-linux.tar.gz</li>
+                            <li>Entra a la carpeta SofiaConsulta.</li>
+                            <li>Doble clic en SofiaConsulta.desktop. Si Ubuntu pregunta, elige Permitir ejecutar.</li>
+                            <li>También puedes abrir la terminal en esa carpeta y ejecutar: ./lanzar-linux.sh</li>
+                            <li>El panel se abre en el navegador. Ahí ya está la herramienta.</li>
+                            <li>Para cerrarla usa Salir de la app, en el panel.</li>
+                        </ol>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <div id="descarga-sharepoint" data-panel-descarga hidden>
+            <section class="descarga contenedor" aria-labelledby="titulo-sharepoint">
+                <svg class="caja-zip" viewBox="0 0 160 140" role="img" aria-label="Caja con archivo ZIP">
+                    <path d="M18 48 H78 L92 62 H142 L150 78 V124 H10 V78 Z" fill="#c9864a"/>
+                    <path d="M18 48 L40 28 H108 L92 48 Z" fill="#e2b07a"/>
+                    <path d="M92 48 L118 28 H132 L108 48 Z" fill="#d7a06a"/>
+                    <path d="M10 78 H150 L142 124 H18 Z" fill="#b8743b"/>
+                    <path d="M70 28 H90 V70 H70 Z" fill="#f7f7f7" stroke="#d9d9d9"/>
+                    <rect x="74" y="40" width="12" height="8" fill="#1a9a45"/>
+                    <rect x="74" y="52" width="12" height="8" fill="#1a9a45" opacity="0.7"/>
+                    <text x="80" y="66" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="9" font-weight="800" fill="#147a38">ZIP</text>
+                </svg>
+                <div>
+                    <h2 id="titulo-sharepoint">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v7m0 0 3-3m-3 3-3-3M8 17h8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Consulta de SharePoint
+                    </h2>
+                    <p>Elige la versión del computador donde se va a guardar y abrir la herramienta. Quien solo recibe el enlace entra por el navegador y no instala nada.</p>
+                    <div class="botones-zip">
+                        <a class="boton-zip boton-windows" href="https://github.com/CDATTG-1/Paquete-de-herramientas-SENA/raw/main/descargas/consulta-sharepoint-windows.zip" download data-paquete>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.2 11 4.1V11H3V5.2Zm0 13.2L11 19.5V12.6H3v5.8ZM12.2 4 21 2.8v8.2h-8.8V4ZM12.2 12.6H21v8.2l-8.8-1.2v-7Z"/></svg>
+                            <span>
+                                <strong>Versión Windows</strong>
+                                <small>ZIP · 95 MB</small>
+                            </span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                        </a>
+                        <a class="boton-zip boton-linux" href="https://github.com/CDATTG-1/Paquete-de-herramientas-SENA/raw/main/descargas/consulta-sharepoint-ubuntu.tar.gz" download data-paquete>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 2.2c1.3 1.5 1.5 2.8.8 4.2 1 .4 1.7 1.2 1.7 2.2 0-.2.4-.5.8-.5.6 1.5-.2 2.6-1.2 3.2 1 .7 1.7 1.8 1.7 3.2 0 2.6-2.2 4.5-5.2 4.5-2.4 0-4.3-1.2-5-3-.2.8-1 1.4-2 1.4v-1.6c.5 0 .8-.3.8-.8 0-1.2.7-2 1.6-2.4-.8-.5-1.4-1.4-1.2-2.6.5 0 .9.3 1.1.8.5-.9 1.4-1.5 2.4-1.7-.4-1.2-.2-2.6 1.3-4.5.3 1.1 1 1.8 2.4 1.6Z"/><circle cx="10.2" cy="8.2" r=".7" fill="#0c4e34"/><circle cx="13.1" cy="8.2" r=".7" fill="#0c4e34"/></svg>
+                            <span>
+                                <strong>Versión Linux</strong>
+                                <small>Ubuntu · 351 MB</small>
+                            </span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v8.2l2.8-2.8 1.4 1.4L12 15.9 6.8 9.8l1.4-1.4 2.8 2.8V3zM5 18h14v2H5z"/></svg>
+                        </a>
+                    </div>
+                    <p class="aviso-descarga" role="status" hidden>El archivo todavía no está publicado. Cuando lo dejes en la carpeta de descargas, el botón lo entregará.</p>
+                </div>
+                <ul class="lista-ok">
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Windows 10 u 11, 64 bits</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Ubuntu 24.04, 64 bits</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> 4 GB de RAM para una persona</li>
+                    <li><span class="ok" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.2 4.6 8.8 10 3.2"/></svg></span> Internet para abrir SharePoint</li>
+                </ul>
+            </section>
+            <section class="pagina-interna contenedor" aria-label="Recursos e instalación de Consulta de SharePoint">
+                <div class="rejilla-ayuda">
+                    <article class="bloque-ayuda">
+                        <h2>Versión Windows</h2>
+                        <p>Para un computador de escritorio o portátil con Windows 10 o Windows 11, de 64 bits. Un celular no la soporta.</p>
+                        <p>RAM: 4 GB para una persona. 8 GB si entran varias al mismo tiempo, porque cada una abre un navegador en ese computador.</p>
+                        <p>Disco: 1 GB libre. El ZIP pesa 95 MB y, ya descomprimido, ocupa 680 MB.</p>
+                        <p>Programas: Edge o Chrome, e internet.</p>
+                        <ol>
+                            <li>Pulsa Versión Windows y guarda el ZIP.</li>
+                            <li>Clic derecho en el archivo y elige Extraer todo.</li>
+                            <li>Entra a la carpeta REVISION DE EVIDENCIAS.</li>
+                            <li>Doble clic en INICIAR BOT ACA.</li>
+                            <li>Espera a que se abra el panel. Ahí ya está la herramienta.</li>
+                        </ol>
+                    </article>
+                    <article class="bloque-ayuda">
+                        <h2>Versión Linux</h2>
+                        <p>Para un computador de escritorio o portátil con Ubuntu 24.04, de 64 bits. Un celular no la soporta.</p>
+                        <p>RAM: 4 GB para una persona. 8 GB si entran varias al mismo tiempo, porque cada una abre un navegador en ese computador.</p>
+                        <p>Disco: 2 GB libres. El archivo pesa 351 MB y, ya extraído, ocupa 1,1 GB.</p>
+                        <p>Programas: Firefox e internet. El navegador de las consultas ya viene dentro.</p>
+                        <ol>
+                            <li>Pulsa Versión Linux y guarda el archivo.</li>
+                            <li>Clic derecho en el archivo y elige Extraer aquí.</li>
+                            <li>Entra a la carpeta RevisionEvidencias.</li>
+                            <li>Doble clic en RevisionEvidencias.</li>
+                            <li>El panel se abre en Firefox. Ahí ya está la herramienta.</li>
+                        </ol>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="pie">
+        <div class="contenedor pie-barra">
+            <div class="marca-bloque">
+                <svg class="marca-icono marca-icono-pie" viewBox="0 0 537 528" fill="currentColor" aria-hidden="true">
+<path fill-rule="evenodd" d="M267.0 277.0 L134.0 505.0 L169.0 523.0 L256.0 374.0 L260.0 370.0 L264.0 368.0 L273.0 368.0 L276.0 370.0 L281.0 376.0 L286.0 386.0 L297.0 403.0 L299.0 408.0 L307.0 420.0 L309.0 425.0 L320.0 442.0 L322.0 447.0 L330.0 459.0 L332.0 464.0 L343.0 481.0 L345.0 486.0 L353.0 498.0 L367.0 523.0 L372.0 521.0 L374.0 519.0 L402.0 505.0 L403.0 503.0 Z M288.0 234.0 L299.0 254.0 L307.0 266.0 L309.0 271.0 L314.0 278.0 L316.0 283.0 L321.0 290.0 L323.0 295.0 L328.0 302.0 L330.0 307.0 L335.0 314.0 L337.0 319.0 L352.0 343.0 L354.0 348.0 L359.0 355.0 L361.0 360.0 L366.0 367.0 L368.0 372.0 L390.0 408.0 L392.0 413.0 L397.0 420.0 L399.0 425.0 L404.0 432.0 L406.0 437.0 L428.0 473.0 L432.0 481.0 L434.0 482.0 L462.0 455.0 L447.0 430.0 L445.0 425.0 L440.0 418.0 L422.0 385.0 L417.0 378.0 L395.0 338.0 L390.0 331.0 L372.0 298.0 L370.0 296.0 L368.0 290.0 L369.0 283.0 L375.0 276.0 L383.0 273.0 L532.0 273.0 L532.0 234.0 Z M245.0 234.0 L4.0 235.0 L4.0 274.0 L152.0 274.0 L158.0 275.0 L162.0 277.0 L167.0 283.0 L167.0 292.0 L164.0 298.0 L162.0 300.0 L160.0 305.0 L158.0 307.0 L156.0 312.0 L154.0 314.0 L152.0 319.0 L150.0 321.0 L148.0 326.0 L146.0 328.0 L144.0 333.0 L142.0 335.0 L140.0 340.0 L138.0 342.0 L136.0 347.0 L134.0 349.0 L132.0 354.0 L130.0 356.0 L128.0 361.0 L126.0 363.0 L124.0 368.0 L122.0 370.0 L120.0 375.0 L98.0 412.0 L95.0 419.0 L77.0 449.0 L74.0 456.0 L104.0 484.0 L106.0 479.0 L120.0 456.0 L123.0 449.0 L141.0 419.0 L144.0 412.0 L162.0 382.0 L165.0 375.0 L187.0 338.0 L190.0 331.0 L208.0 301.0 L211.0 294.0 L229.0 264.0 L232.0 257.0 L242.0 241.0 Z M378.0 215.0 L412.0 214.0 L416.0 206.0 L420.0 201.0 L473.0 202.0 L479.0 214.0 L516.0 215.0 L516.0 213.0 L467.0 139.0 L430.0 139.0 Z M447.0 158.0 L451.0 163.0 L453.0 168.0 L462.0 182.0 L461.0 185.0 L431.0 182.0 L444.0 160.0 Z M255.0 139.0 L255.0 215.0 L287.0 214.0 L289.0 166.0 L332.0 215.0 L375.0 215.0 L375.0 139.0 L343.0 139.0 L340.0 187.0 L299.0 140.0 Z M149.0 139.0 L149.0 215.0 L240.0 215.0 L240.0 198.0 L182.0 197.0 L183.0 183.0 L234.0 183.0 L234.0 167.0 L182.0 166.0 L183.0 155.0 L238.0 155.0 L238.0 139.0 Z M32.0 153.0 L31.0 156.0 L31.0 165.0 L33.0 170.0 L38.0 175.0 L44.0 178.0 L57.0 182.0 L92.0 188.0 L100.0 193.0 L100.0 195.0 L94.0 200.0 L89.0 201.0 L74.0 201.0 L65.0 198.0 L62.0 195.0 L62.0 190.0 L29.0 190.0 L30.0 198.0 L33.0 204.0 L36.0 207.0 L45.0 212.0 L52.0 214.0 L67.0 216.0 L91.0 216.0 L108.0 214.0 L118.0 211.0 L126.0 207.0 L132.0 201.0 L134.0 197.0 L134.0 187.0 L131.0 181.0 L125.0 176.0 L119.0 173.0 L109.0 170.0 L74.0 164.0 L69.0 162.0 L66.0 159.0 L66.0 156.0 L68.0 154.0 L76.0 152.0 L86.0 152.0 L95.0 154.0 L99.0 158.0 L100.0 161.0 L131.0 160.0 L131.0 157.0 L128.0 150.0 L123.0 145.0 L117.0 142.0 L100.0 138.0 L64.0 138.0 L46.0 142.0 L37.0 147.0 Z M261.0 4.0 L249.0 7.0 L239.0 12.0 L226.0 23.0 L219.0 33.0 L214.0 45.0 L212.0 54.0 L212.0 68.0 L215.0 81.0 L221.0 93.0 L235.0 108.0 L243.0 113.0 L253.0 117.0 L264.0 119.0 L273.0 119.0 L287.0 116.0 L292.0 113.0 L294.0 113.0 L302.0 108.0 L313.0 97.0 L322.0 81.0 L325.0 68.0 L325.0 55.0 L323.0 45.0 L318.0 33.0 L311.0 23.0 L301.0 14.0 L288.0 7.0 L276.0 4.0 Z"/>
+</svg>
+                <span class="marca-sep" aria-hidden="true"></span>
+                <p class="pie-lema">SENA, más formación, más oportunidades</p>
+            </div>
+            <div class="pie-simbolos" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9.2 12 3l10 6.2-10 4.6L2 9.2Zm5 3.2V16.2c0 .2 2.1 2.3 5 2.3s5-2.1 5-2.3V12.4l-5 2.3-5-2.3Zm14-1.4V16h-1.6v-4.2L21 11Z"/></svg>
+                <span class="pie-linea"></span>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s7-4.4 7-11a4 4 0 0 0-7-2 4 4 0 0 0-7 2c0 6.6 7 11 7 11Z"/></svg>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.4/dist/sweetalert2.all.min.js"></script>
+    <script src="js/pagina.js"></script>
+</body>
+</html>
