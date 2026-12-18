@@ -1,0 +1,2 @@
+descargas/consulta-sharepoint-ubuntu.tar.gz filter=lfs diff=lfs merge=lfs -text
+descargas/bot-sofia-windows.zip filter=lfs diff=lfs merge=lfs -text
